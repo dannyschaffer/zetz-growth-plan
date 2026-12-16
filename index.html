@@ -1,0 +1,600 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<title>Digital lead generation and ZETZ growth: strategy and proposal</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root {
+    --ink:#0e1a18; --paper:#f3f5f3; --panel:#ffffff; --panel-2:#eaeeeb; --line:#d3dbd6;
+    --muted:#5c6a65; --muted-2:#7d8a85; --accent:#0d7c66; --accent-d:#0a5f4e; --accent-w:#e2f0eb;
+    --amber:#b5721a; --amber-w:#f6ead6; --brick:#a8442f; --brick-w:#f4dfd8;
+    --text:#16211e; --text-2:#38443f;
+    --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,"Times New Roman",serif;
+    --sans:ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    --mono:"SFMono-Regular","Berkeley Mono",ui-monospace,"Cascadia Code",Menlo,Consolas,monospace;
+    --spine:42rem;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ink:#0b1310; --paper:#0d1613; --panel:#131f1b; --panel-2:#182521; --line:#26332e;
+      --muted:#91a099; --muted-2:#74827c; --accent:#3fae95; --accent-d:#63c4ac; --accent-w:#142a24;
+      --amber:#d99a45; --amber-w:#2a2213; --brick:#d97a63; --brick-w:#2c1913;
+      --text:#e5ebe8; --text-2:#b8c4bf;
+    }
+  }
+  :root[data-theme="light"]{--ink:#0e1a18;--paper:#f3f5f3;--panel:#ffffff;--panel-2:#eaeeeb;--line:#d3dbd6;--muted:#5c6a65;--muted-2:#7d8a85;--accent:#0d7c66;--accent-d:#0a5f4e;--accent-w:#e2f0eb;--amber:#b5721a;--amber-w:#f6ead6;--brick:#a8442f;--brick-w:#f4dfd8;--text:#16211e;--text-2:#38443f;}
+  :root[data-theme="dark"]{--ink:#0b1310;--paper:#0d1613;--panel:#131f1b;--panel-2:#182521;--line:#26332e;--muted:#91a099;--muted-2:#74827c;--accent:#3fae95;--accent-d:#63c4ac;--accent-w:#142a24;--amber:#d99a45;--amber-w:#2a2213;--brick:#d97a63;--brick-w:#2c1913;--text:#e5ebe8;--text-2:#b8c4bf;}
+
+  * { box-sizing:border-box; }
+  html { -webkit-text-size-adjust:100%; }
+  body { margin:0; background:var(--paper); color:var(--text); font-family:var(--sans); font-size:17px; line-height:1.64; -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility; }
+  ::selection { background:var(--accent); color:#fff; }
+  a { color:var(--accent-d); text-decoration:none; border-bottom:1px solid color-mix(in srgb,var(--accent) 35%,transparent); }
+  a:hover { border-bottom-color:var(--accent); }
+  :focus-visible { outline:2px solid var(--accent); outline-offset:3px; border-radius:2px; }
+
+  .wrap { max-width:var(--spine); margin:0 auto; padding:0 clamp(1.15rem,5vw,1.6rem); }
+  .eyebrow { font-family:var(--mono); font-size:0.72rem; letter-spacing:0.18em; text-transform:uppercase; color:var(--muted); margin:0; }
+  h1,h2,h3 { font-family:var(--serif); font-weight:600; text-wrap:balance; line-height:1.14; letter-spacing:-0.01em; }
+  p { margin:0 0 1.1rem; }
+  strong { color:var(--text); font-weight:650; }
+
+  /* masthead */
+  .mast { background:radial-gradient(120% 90% at 88% -10%, color-mix(in srgb,var(--accent) 22%,transparent), transparent 60%), var(--ink); color:#eef4f1; border-bottom:1px solid rgba(255,255,255,.08); }
+  .mast .wrap { padding-top:clamp(2.8rem,7vw,4.4rem); padding-bottom:clamp(2.2rem,5vw,3rem); max-width:46rem; }
+  .mast .eyebrow { color:color-mix(in srgb,var(--accent) 65%,#cfe6df); }
+  .mast h1 { font-size:clamp(2rem,6vw,3.4rem); margin:0.8rem 0 0; color:#f4f8f6; max-width:18ch; }
+  .mast .lede { font-family:var(--serif); font-style:italic; font-size:clamp(1.1rem,2.6vw,1.35rem); color:#c6d6d0; max-width:40ch; margin:1.1rem 0 0; line-height:1.45; }
+  .metabar { display:flex; flex-wrap:wrap; gap:0.4rem 1.8rem; margin-top:clamp(1.8rem,4vw,2.4rem); padding-top:1.2rem; border-top:1px solid rgba(255,255,255,.12); font-family:var(--mono); font-size:0.72rem; letter-spacing:0.03em; color:#9fb3ac; }
+  .metabar b { color:#e2ede9; font-weight:500; }
+  .freechip { display:inline-block; margin-top:1.3rem; font-family:var(--mono); font-size:0.7rem; letter-spacing:0.1em; text-transform:uppercase; color:#bfe6db; border:1px solid color-mix(in srgb,var(--accent) 50%,transparent); border-radius:20px; padding:0.3rem 0.8rem; }
+
+  main { padding-block:clamp(2.2rem,5vw,3.4rem); }
+  .intro p { font-size:1.14rem; color:var(--text-2); }
+  .intro .wrap { max-width:44rem; }
+
+  .finding { border-top:1px solid var(--line); padding-block:clamp(2rem,4.5vw,2.8rem); }
+  .fnum { font-family:var(--mono); font-size:0.74rem; letter-spacing:0.16em; text-transform:uppercase; color:var(--accent-d); margin:0 0 0.5rem; }
+  .finding h2 { font-size:clamp(1.5rem,3.6vw,2rem); margin:0 0 0.9rem; }
+  .finding h2 .q { color:var(--muted-2); font-style:italic; font-weight:500; }
+
+  .figure { background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:1.3rem 1.3rem 1rem; margin:0 0 1.4rem; }
+  .figure .chead { display:flex; justify-content:space-between; align-items:baseline; gap:1rem; flex-wrap:wrap; margin-bottom:0.5rem; }
+  .figure .chead h4 { font-family:var(--sans); font-size:0.92rem; font-weight:650; margin:0; color:var(--text); }
+  .figure .chead .src { font-family:var(--mono); font-size:0.66rem; color:var(--muted-2); }
+  .chartwrap { width:100%; overflow-x:auto; }
+  svg.chart { display:block; width:100%; min-width:500px; height:auto; }
+  .cx-lab,.cy-lab { font-family:var(--mono); font-size:10px; fill:var(--muted); }
+  .annot { font-family:var(--mono); font-size:10.5px; fill:var(--brick); font-weight:600; }
+  .annot-2 { font-family:var(--mono); font-size:10.5px; fill:var(--muted); }
+
+  .metrics { display:grid; grid-template-columns:repeat(auto-fit,minmax(8.5rem,1fr)); gap:1px; background:var(--line); border:1px solid var(--line); border-radius:8px; overflow:hidden; margin:1.4rem 0; }
+  .metric { background:var(--panel); padding:1rem 1.1rem; }
+  .metric .v { font-family:var(--mono); font-size:1.55rem; font-weight:600; letter-spacing:-0.02em; color:var(--text); font-variant-numeric:tabular-nums; line-height:1; }
+  .metric .v.bad { color:var(--brick); }
+  .metric .v.good { color:var(--accent-d); }
+  .metric .l { font-size:0.76rem; color:var(--muted); margin-top:0.45rem; line-height:1.3; }
+
+  .callout { background:var(--panel); border:1px solid var(--line); border-left:3px solid var(--accent); padding:1.1rem 1.3rem; margin:1.4rem 0; border-radius:4px; }
+  .callout.good { border-left-color:var(--accent); background:color-mix(in srgb,var(--accent-w) 45%,var(--panel)); }
+  .callout.warn { border-left-color:var(--amber); background:color-mix(in srgb,var(--amber-w) 50%,var(--panel)); }
+  .callout .tag { font-family:var(--mono); font-size:0.68rem; letter-spacing:0.12em; text-transform:uppercase; color:var(--accent-d); display:block; margin-bottom:0.35rem; }
+  .callout.warn .tag { color:var(--amber); }
+  .callout p:last-child { margin-bottom:0; }
+
+  ul.clean { list-style:none; padding:0; margin:1rem 0; }
+  ul.clean li { position:relative; padding-left:1.6rem; margin-bottom:0.65rem; }
+  ul.clean li::before { content:""; position:absolute; left:0; top:0.6em; width:0.6rem; height:0.6rem; border:2px solid var(--accent); border-radius:2px; }
+  ul.clean.tick li::before { border-radius:50%; }
+
+  .fixlist { display:grid; gap:0.75rem; margin:1.2rem 0; }
+  .fix { background:var(--panel); border:1px solid var(--line); border-radius:6px; padding:0.9rem 1.1rem; }
+  .fix h4 { font-family:var(--sans); font-size:0.98rem; margin:0 0 0.25rem; color:var(--text); }
+  .fix p { font-size:0.88rem; color:var(--text-2); margin:0; }
+  .fix .now { font-family:var(--mono); font-size:0.64rem; letter-spacing:0.08em; text-transform:uppercase; color:var(--accent-d); }
+
+  /* engagement */
+  .engage { border-top:1px solid var(--line); padding-block:clamp(2.2rem,5vw,3rem); }
+  .phasecard { border:1px solid var(--line); border-radius:8px; overflow:hidden; margin:1.3rem 0; background:var(--panel); }
+  .phasecard .ptop { padding:1.1rem 1.3rem 0.9rem; border-bottom:1px solid var(--line); display:flex; justify-content:space-between; align-items:baseline; gap:1rem; flex-wrap:wrap; }
+  .phasecard.p1 .ptop { background:var(--accent-w); }
+  .phasecard .ptag { font-family:var(--mono); font-size:0.68rem; letter-spacing:0.1em; text-transform:uppercase; color:var(--accent-d); }
+  .phasecard h3 { font-size:1.25rem; margin:0.25rem 0 0; }
+  .phasecard .price { font-family:var(--mono); font-size:1.15rem; font-weight:600; color:var(--text); white-space:nowrap; }
+  .phasecard .price small { display:block; font-size:0.62rem; letter-spacing:0.06em; color:var(--muted); text-transform:uppercase; text-align:right; margin-top:0.15rem; }
+  .phasecard .pbody { padding:1.1rem 1.3rem; }
+  .phasecard .pbody p { font-size:0.92rem; color:var(--text-2); }
+  .phasecard .pbody ul.clean li { font-size:0.9rem; }
+  .phasecard .out { font-family:var(--mono); font-size:0.74rem; color:var(--muted); border-top:1px dashed var(--line); padding-top:0.7rem; margin-top:0.9rem; }
+  .phasecard .out b { color:var(--accent-d); font-weight:600; }
+
+  .provisional { display:inline-block; font-family:var(--mono); font-size:0.6rem; letter-spacing:0.08em; text-transform:uppercase; color:var(--amber); border:1px dashed var(--amber); border-radius:3px; padding:0.1rem 0.4rem; vertical-align:middle; margin-left:0.5rem; }
+
+  .stefan { font-family:var(--serif); font-style:italic; font-size:1.08rem; color:var(--text-2); border-left:2px solid var(--accent); padding-left:1rem; margin:1.4rem 0; }
+
+  footer { background:var(--ink); color:#b9c9c3; border-top:1px solid var(--line); margin-top:1rem; }
+  footer .wrap { padding-block:2.4rem; max-width:44rem; }
+  footer .eyebrow { color:color-mix(in srgb,var(--accent) 60%,#cfe6df); }
+  footer h3 { color:#f0f6f3; font-size:1.5rem; margin:0.6rem 0 0.6rem; }
+  footer p { color:#aebeb8; font-size:0.95rem; }
+  footer .sig { font-family:var(--mono); font-size:0.74rem; color:#8ea39c; margin-top:1.2rem; }
+
+  .toggle { position:fixed; top:0.8rem; right:0.8rem; z-index:50; font-family:var(--mono); font-size:0.66rem; letter-spacing:0.08em; text-transform:uppercase; background:color-mix(in srgb,var(--panel) 86%,transparent); color:var(--muted); border:1px solid var(--line); border-radius:20px; padding:0.35rem 0.7rem; cursor:pointer; backdrop-filter:blur(6px); }
+  .toggle:hover { color:var(--text); border-color:var(--accent); }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .reveal { opacity:0; transform:translateY(9px); animation:rise .7s cubic-bezier(.2,.7,.2,1) forwards; }
+    @keyframes rise { to { opacity:1; transform:none; } }
+    svg.chart .draw { stroke-dasharray:1600; stroke-dashoffset:1600; animation:dash 1.8s ease-out .3s forwards; }
+    @keyframes dash { to { stroke-dashoffset:0; } }
+  }
+</style>
+<style>
+ .zp{max-width:var(--spine,42rem);margin:0 auto;padding:3rem 1.25rem 5rem;font-family:var(--sans);color:var(--text);line-height:1.6}
+ .zp h1{font-family:var(--serif);font-size:2.1rem;line-height:1.2;margin:0 0 .5rem}
+ .zp h2{font-family:var(--serif);font-size:1.5rem;margin:2.6rem 0 .6rem;padding-top:1rem;border-top:1px solid var(--line)}
+ .zp h3{font-size:1.05rem;margin:1.8rem 0 .4rem;color:var(--accent-d)}
+ .zp table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.92rem;display:block;overflow-x:auto}
+ .zp th,.zp td{border:1px solid var(--line);padding:.45rem .6rem;text-align:left;vertical-align:top}
+ .zp th{background:var(--panel-2)}
+ .zp li{margin:.3rem 0}
+ .zp h1 + p{color:var(--muted)}
+</style>
+</head>
+<body>
+<main class="zp">
+<h1>Digital lead generation and ZETZ growth: strategy and proposal</h1>
+<p>Prepared by Danny Schaffer, Heynow · 16 December 2026</p>
+<h2>Summary</h2>
+<p>There is a real, winnable opening in funeral cover leads, but because we are building a new brand from scratch, this is a 12-month play with a staged payoff.</p>
+<ul>
+<li><strong>Search demand is large and the competition is weak.</strong> "Funeral cover" alone gets about 9,900 Google searches a month in South Africa, and searches for insurer prices add about 21,000 more. No independent site ranks on page 1: the insurers do, on brand strength alone.</li>
+<li><strong>AI answers are open too.</strong> In 18 AI answers we checked (ChatGPT, Gemini, Perplexity, Google AI Overviews and AI Mode), small independent sites are already cited next to the insurers.</li>
+<li><strong>First leads come from channels you control, from about month 2.</strong> That means a calculator link in your existing voice and SMS campaigns, then advertorials. Organic search and AI visibility build from months 3–6 and lower cost per lead from month 6 onward.</li>
+<li><strong>ZETZ grows through sales, not search.</strong> Searches for VoIP and cloud telephony total a few hundred a month. ZETZ needs a published price page and listings on the sites AI already cites, so the person you hire to sell it has proof to send.</li>
+</ul>
+<h2>What the research says</h2>
+<p>People searching for funeral cover want a price and a comparison, and the insurers can't give them one. Figures are monthly Google searches in South Africa (Ubersuggest, December 2026). Difficulty is Ubersuggest's 0–100 SEO score.</p>
+<table>
+<thead>
+<tr>
+<th>What people search</th>
+<th>Searches a month</th>
+<th>Difficulty</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>"[insurer] funeral cover price(s)", all insurers</td>
+<td>~21,000</td>
+<td>Low (10–30)</td>
+</tr>
+<tr>
+<td>Cover for parents, pensioners, over 70/75/80, no waiting period</td>
+<td>~13,000</td>
+<td>Low (10–30)</td>
+</tr>
+<tr>
+<td>funeral cover</td>
+<td>9,900</td>
+<td>Low (23)</td>
+</tr>
+<tr>
+<td>best / top 10 / compare / quotes</td>
+<td>~4,850</td>
+<td>Low (10–30)</td>
+</tr>
+<tr>
+<td>How much does a funeral cost</td>
+<td>~400</td>
+<td>Low (15–21)</td>
+</tr>
+</tbody>
+</table>
+<h3>Google</h3>
+<ul>
+<li><strong>No independent site ranks on page 1 for "funeral cover".</strong> AVBOB, Capitec, Metropolitan, Assupol and other insurers hold it. Hippo sits at #11 for "best funeral cover in South Africa".</li>
+<li><strong>Parents and pensioners are a large, separate segment.</strong> It matches the mass-market target.</li>
+<li><strong>Google shows an AI Overview on these searches.</strong> Pages must answer the question in their first two lines to be picked up.</li>
+</ul>
+<h3>AI answers</h3>
+<ul>
+<li><strong>Small independent sites already get cited</strong>, including funeralza.co.za, rateweb.co.za and moneywise.co.za. A new, well-built site can get in.</li>
+<li><strong>Hippo owns "compare funeral quotes" in ChatGPT.</strong> It is weak on Google for funeral but strong in AI, so we compete on both.</li>
+<li><strong>AI's funeral-cost figure comes from one insurer's blog survey (1Life, March 2026).</strong> No independent, itemised funeral cost index exists. That gap is our PR play.</li>
+<li><strong>AI answers questions about cover for parents over 70 from age-limit tables.</strong> An up-to-date, sourced table is the kind of page it cites.</li>
+</ul>
+<h3>Later verticals</h3>
+<ul>
+<li><strong>Life insurance gets about 4,400 searches a month.</strong></li>
+<li><strong>Debt review gets 8,100 searches a month, at about US$18 per ad click.</strong> That price signals valuable leads, but the NCR regulates it, so it comes later.</li>
+</ul>
+<h3>ZETZ Communications</h3>
+<ul>
+<li><strong>zetzcommunications.com gets about 3 visits a month</strong> and was last updated in 2020. Its 712 linking domains sit at domain authority 4.</li>
+<li><strong>Telephony searches are small:</strong> VoIP 1,600 a month, bulk SMS 3,600, cloud PBX and SIP trunk about 170 each.</li>
+<li><strong>ZETZ doesn't appear in AI answers about VoIP.</strong> Asked for the cheapest business VoIP in South Africa, AI quotes published per-extension prices (from R26) and cites whichvoip.co.za most.</li>
+</ul>
+<h2>The B2C strategy</h2>
+<p>Buying Google and Facebook traffic for insurance leads costs too much to work, so the plan rests on owned assets, information nobody else publishes and channels you already control.</p>
+<ol>
+<li><strong>One trusted brand, built to be cited.</strong> It's an independent site that answers what insurers won't: what each policy costs, which covers parents over 70, which has no waiting period, and what a funeral actually costs. Every page answers first, shows sources and dates, and leads to the calculator.</li>
+<li><strong>The funeral cost calculator turns visitors into leads.</strong> Marc's "what do you want your funeral to look like" flow turns "is R50,000 enough?" into a personal cover gap, which is the natural moment to offer quotes. Before launch it needs proper hosting so Google and AI can read it, plus a clean domain, tracking and a consent step.</li>
+<li><strong>The calculator captures the lead.</strong> The result ends in a short form: name, number, cover needed, POPIA consent and an optional "How did you find us?". The lead then goes straight to the right buyer. If your team can build a WhatsApp chat flow, we add a "get quotes on WhatsApp" button as well, because it suits this market. The launch doesn't wait for it.</li>
+<li><strong>A South African Funeral Cost Index is the PR asset.</strong> We collect real prices from funeral parlours across provinces ourselves: coffins, transport, catering and tents. Anonymised calculator data adds to it over time. Journalists, advertorials and AI answers can all quote it. See the Digital PR plan below.</li>
+<li><strong>Content is built in order of money, not volume.</strong></li>
+<li>Funeral cover prices by insurer: a hub page plus one page per insurer. Several insurers are your clients, so we agree up front how comparisons are framed.</li>
+<li>Cover for parents, pensioners and over 70/75/80, with an age-limit table.</li>
+<li>Cover with no waiting period.</li>
+<li>Best funeral cover in South Africa, with a published method and no self-ranking.</li>
+<li>How much a funeral costs, built on the calculator and the index.</li>
+<li><strong>Every page is built on real data, not templates.</strong> That keeps it safe under Google's rules on mass-produced pages.</li>
+<li><strong>Your existing voice and SMS campaigns come first.</strong> Marc built the calculator to give people a reason to respond to these messages: instead of "R50,000 cover for up to seven people", the message asks what funeral they want and shows the gap. Adding the calculator link to campaigns you already run is the fastest way to first leads, as long as the consent you hold allows it. Then come advertorials and native articles (News24 and similar).</li>
+<li><strong>AI visibility is tracked monthly.</strong> We track a fixed set of buyer questions in ChatGPT and in Google's AI Overviews and AI Mode, and add Perplexity only if it sends real visits. We report whether the brand is recommended separately from whether it is only cited. GA4's AI traffic channel and the "How did you find us?" answers show the leads AI actually sends. For ZETZ we also track Claude, which business buyers use.</li>
+</ol>
+<h2>Digital PR plan</h2>
+<p>Earned coverage built on original data is the best-supported way for a new site to gain links and AI mentions. So the PR plan centres on a few data assets that only this brand can publish, pitched first to the outlets AI already cites.</p>
+<h3>The assets</h3>
+<ol>
+<li><strong>The South African Funeral Cost Index (flagship).</strong> We collect itemised prices ourselves from funeral parlours in all nine provinces, using their published price lists and quote requests: coffin, transport, catering, tent, venue and burial or cremation. Anonymised calculator data adds to it over time. It's published at one permanent URL with no year in the address, a short method note, stated limitations, a downloadable CSV and a free-to-reuse licence, then updated in place twice a year.</li>
+<li><strong>Funeral cover age limits and waiting periods by insurer.</strong> A maintained reference table. AI already builds its "cover for parents over 70" answers from tables like this.</li>
+<li><strong>"What R50,000 of funeral cover actually pays for."</strong> One quotable number from the index, aimed squarely at the 50,000-rand SMS offers people receive.</li>
+<li><strong>Province and city cuts of the index</strong> for regional newsrooms, which get pitched far less than national desks.</li>
+</ol>
+<p>The index is the main asset, updated twice a year. The others come in one at a time as part of the every-second-month extras (see Scope and fees). Not every asset earns coverage: in one published sample, only 13 of 33 data pages earned a link, and the median wait for the first link was 80 days.</p>
+<h3>Where we pitch</h3>
+<ul>
+<li><strong>Outlets AI already cites come first.</strong> For funeral questions these include MoneyWise, Uni24, Rateweb and FuneralZA. We build the media list from the AI answers we track, not from domain authority.</li>
+<li><strong>The "best funeral cover" roundups AI cites</strong> (MoneyWise, Uni24, Rateweb): we ask them to include the brand, or take a placement labelled as sponsored. Being on these pages is the fastest way to become the name AI recommends.</li>
+<li><strong>Regional and community newsrooms</strong> get the province and city figures.</li>
+<li><strong>Personal-finance writers</strong> get the index and the R50,000 story.</li>
+<li><strong>Replacing an outdated figure:</strong> the funeral-cost number AI quotes today comes from 1Life's March 2026 survey. Once the index is live, we email the sites that quote that number and offer our newer one.</li>
+</ul>
+<h3>What it is not</h3>
+<ul>
+<li><strong>We don't start with national news PR.</strong> Mass-media campaigns tend to work once a brand has real search demand of its own. A new brand starts with regional, personal-finance and niche outlets and builds up.</li>
+<li><strong>Advertorials are a lead channel, not an authority channel.</strong> Paid placements are labelled as sponsored and their links carry no SEO weight. We measure them on cost per lead.</li>
+</ul>
+<h3>Order and timing</h3>
+<p>The price and situation pages go live first, then the index. Parlour research runs in March and April, the first edition is published in June, and province cuts follow. We report on links, AI mentions and branded searches 90 days after each asset goes live.</p>
+<h2>The brand name</h2>
+<p>We recommend a short local name that is easy to say and leaves "funeral" out. A keyword domain can sit alongside it for the calculator. Below are 31 options with an available .co.za domain, for a vote.</p>
+<ul>
+<li><strong>Leave "funeral" out of the main brand.</strong> Rankings come from the pages, such as the price and situation pages, not from the domain name. A funeral name would also block the later move into life, credit and car.</li>
+<li><strong>A distinctive name helps with AI.</strong> AI engines recognise a brand more easily when its name isn't a common phrase. "Check my cover", for example, is already a button on insurers' sites.</li>
+<li><strong>The name should be local and easy to say.</strong> It has to work for English, Zulu, Xhosa and Sotho speakers alike. Sounds like "hl" and clicks get in the way.</li>
+<li><strong>A keyword domain can sit alongside it.</strong> It would host the calculator and be used for PR and advertorials.</li>
+</ul>
+<h3>Shortlist for a vote</h3>
+<p>Every .co.za below was free when checked on 10 and 15 December 2026. Most single local words (Thusa, Boloka, Tsela, Kuhle, Mpilo, Khaya and others) are already registered. Some are parked and may be for sale. The translations are our working versions, so first-language speakers should check meaning and feel before the vote.</p>
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Meaning</th>
+<th>Style</th>
+<th>Fit and risks</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Muzi</td>
+<td>Household, homestead (isiZulu <em>umuzi</em>)</td>
+<td>Local word</td>
+<td>One easy word about the family, so it stretches to every product. Also a common first name</td>
+</tr>
+<tr>
+<td>Sivikele</td>
+<td>"Protect us" (isiZulu)</td>
+<td>Local word</td>
+<td>.com also free. Three syllables, clear meaning</td>
+</tr>
+<tr>
+<td>Vikelo</td>
+<td>From <em>vikela</em>, "protect"</td>
+<td>Local word</td>
+<td>.com taken. A small company trades as Vikelo Security</td>
+</tr>
+<tr>
+<td>Sibheke</td>
+<td>"Let us look" (isiZulu)</td>
+<td>Local word</td>
+<td>Fits a compare-and-check brand. The "bh" sound may trip non-Zulu speakers</td>
+</tr>
+<tr>
+<td>Siyabheka</td>
+<td>"We are looking out (for you)"</td>
+<td>Local word</td>
+<td>Warm meaning, but long</td>
+</tr>
+<tr>
+<td>Thusa Cover</td>
+<td><em>Thusa</em>, "help" (Sesotho/Setswana)</td>
+<td>Local + Cover</td>
+<td>Easy to say. "Cover" ties it to insurance, not loans or debt</td>
+</tr>
+<tr>
+<td>Boloka Cover</td>
+<td><em>Boloka</em>, "keep safe, save" (Sesotho/Setswana)</td>
+<td>Local + Cover</td>
+<td>Meaning suits savings and cover alike</td>
+</tr>
+<tr>
+<td>Themba Cover</td>
+<td><em>Themba</em>, "hope, trust" (isiZulu)</td>
+<td>Local + Cover</td>
+<td>Trust is the right promise. Themba is a common name</td>
+</tr>
+<tr>
+<td>Mpilo Cover</td>
+<td><em>Mpilo</em>, "life" (isiZulu)</td>
+<td>Local + Cover</td>
+<td>Leads naturally into life cover</td>
+</tr>
+<tr>
+<td>Lekola Cover</td>
+<td><em>Lekola</em>, "check, inspect" (Sesotho)</td>
+<td>Local + Cover</td>
+<td>Same idea as Hlola, easier to say</td>
+</tr>
+<tr>
+<td>Botsa Cover</td>
+<td><em>Botsa</em>, "ask" (Sesotho/Setswana)</td>
+<td>Local + Cover</td>
+<td>Fits a WhatsApp "ask us" brand</td>
+</tr>
+<tr>
+<td>Tsela Cover</td>
+<td><em>Tsela</em>, "the way" (Sesotho/Setswana)</td>
+<td>Local + Cover</td>
+<td>Simple and positive</td>
+</tr>
+<tr>
+<td>Kuhle Cover</td>
+<td><em>Kuhle</em>, "it's good" (isiZulu)</td>
+<td>Local + Cover</td>
+<td>Friendly, everyday word</td>
+</tr>
+<tr>
+<td>Kamoso Cover</td>
+<td><em>Kamoso</em>, "tomorrow" (Setswana)</td>
+<td>Local + Cover</td>
+<td>Future-facing, fits planning</td>
+</tr>
+<tr>
+<td>Sonke Cover</td>
+<td><em>Sonke</em>, "all of us" (isiZulu)</td>
+<td>Local + Cover</td>
+<td>Inclusive, mass-market feel</td>
+</tr>
+<tr>
+<td>Kopano Cover</td>
+<td><em>Kopano</em>, "togetherness" (Sesotho)</td>
+<td>Local + Cover</td>
+<td>Community and stokvel feel</td>
+</tr>
+<tr>
+<td>Lethu Cover</td>
+<td><em>Lethu</em>, "ours" (isiZulu)</td>
+<td>Local + Cover</td>
+<td>Ownership feel</td>
+</tr>
+<tr>
+<td>Nathi Cover</td>
+<td><em>Nathi</em>, "with us" (isiZulu)</td>
+<td>Local + Cover</td>
+<td>Short. Nathi is a common name</td>
+</tr>
+<tr>
+<td>Pelo Cover</td>
+<td><em>Pelo</em>, "heart" (Sesotho/Setswana)</td>
+<td>Local + Cover</td>
+<td>Emotional and short</td>
+</tr>
+<tr>
+<td>Gogo Cover</td>
+<td><em>Gogo</em>, "granny"</td>
+<td>Local + Cover</td>
+<td>Speaks straight to the parents-over-70 segment, but too narrow for the main brand</td>
+</tr>
+<tr>
+<td>Ask Malume</td>
+<td>"Ask uncle"</td>
+<td>Persona</td>
+<td>A trusted-uncle voice for WhatsApp. Memorable. .com registered in Oct 2026</td>
+</tr>
+<tr>
+<td>Ask Sisi</td>
+<td>"Ask sister"</td>
+<td>Persona</td>
+<td>Same idea, a female voice</td>
+</tr>
+<tr>
+<td>Mzansi Compare</td>
+<td>"Compare, South Africa"</td>
+<td>SA English</td>
+<td>Says what it does and stretches to every product, but is generic and weaker as an entity</td>
+</tr>
+<tr>
+<td>Mzansi Quotes</td>
+<td>"Quotes, South Africa"</td>
+<td>SA English</td>
+<td>Descriptive, same trade-off</td>
+</tr>
+<tr>
+<td>Yebo Cover</td>
+<td>"Yes, cover"</td>
+<td>SA English</td>
+<td>Friendly and clear</td>
+</tr>
+<tr>
+<td>Shap Cover</td>
+<td>From "shap shap", all good</td>
+<td>SA slang</td>
+<td>Playful, may read as informal for insurance. .co.za and .com both free</td>
+</tr>
+<tr>
+<td>Kasi Quotes</td>
+<td><em>Kasi</em>, township</td>
+<td>SA slang</td>
+<td>Direct to the target market, but risks sounding patronising</td>
+</tr>
+<tr>
+<td>Fair Cover</td>
+<td>Plain English</td>
+<td>English</td>
+<td>Promise of fairness. Generic</td>
+</tr>
+<tr>
+<td>Cover Compass</td>
+<td>Plain English</td>
+<td>English</td>
+<td>Suggests guidance. Generic</td>
+</tr>
+<tr>
+<td>CoverMate</td>
+<td>Plain English</td>
+<td>English</td>
+<td>Friendly. Generic</td>
+</tr>
+<tr>
+<td>CheckMyCover</td>
+<td>Plain English</td>
+<td>English</td>
+<td>Insurers already use the phrase on their own sites</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Calculator keyword domains, also free:</strong> funeralcost.co.za, funeralcalculator.co.za, funeralquotes.co.za and comparefuneral.co.za.</p>
+<p><strong>Our shortlist for the vote:</strong> Muzi, Shap Cover, and Sivikele. Together they cover two styles: a single local word and a local word plus "Cover".</p>
+<p><strong>Next step:</strong> register the chosen name and one calculator domain now, for a few hundred rand, so they aren't lost. Have first-language speakers check the meaning and feel before launch.</p>
+<h2>The ZETZ strategy</h2>
+<p>ZETZ grows through direct sales by the person you hire, backed by public proof that it is the cheapest. The website is there to prove that claim, not to pull in search traffic.</p>
+<ol>
+<li><strong>Prove "cheapest" in public.</strong> Publish a clear price page covering price per extension, per minute, SIP trunk and bulk SMS. Add a savings calculator comparing what a business pays now with what it would pay with ZETZ. AI ranks VoIP providers by published price, so this is the biggest single lever.</li>
+<li><strong>Get listed where AI looks.</strong> Start with whichvoip.co.za, then the other South African telecom comparison sites and business directories AI cites.</li>
+<li><strong>Rebuild the site.</strong> We check the current site first, but rebuilding from scratch around today's products (cloud telephony, VoIP, fibre and LTE) is likely quicker than patching the 2020 site.</li>
+<li><strong>Add a few targeted pages.</strong> Start with an honest "how to choose a VoIP provider in South Africa" page, which is the kind of page AI cites for a brand it doesn't know yet. Then cover the cheapest VoIP provider in South Africa, SIP trunk providers and bulk SMS, so AI can cite ZETZ and sales has proof to send.</li>
+</ol>
+<h2>Timeline and what to expect</h2>
+<p>The first two months build the brand, so first digital leads arrive around March 2027 and organic search starts paying back from about month 6. Google holds new financial-services websites to a higher trust standard, so organic results take months, not weeks.</p>
+<table>
+<thead>
+<tr>
+<th>Phase</th>
+<th>Dates (indicative)</th>
+<th>What happens</th>
+<th>What you'll see</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Decisions</td>
+<td>16 Dec – 9 Jan</td>
+<td>Name vote, compliance route, lead buyers and prices, ZETZ rate card</td>
+<td>Decisions, not leads</td>
+</tr>
+<tr>
+<td>0. Foundations</td>
+<td>12 Jan – end Feb</td>
+<td>Brand and domain, compliance and consent wording, site build, hardened calculator with a lead form, tracking, the first 15–20 money pages, launch-day profiles. ZETZ: site rebuild, price page, whichvoip listing</td>
+<td>A live, measurable funnel. <strong>No meaningful lead volume yet.</strong></td>
+</tr>
+<tr>
+<td>1. First leads</td>
+<td>Mar – Apr</td>
+<td>Calculator link added to your voice and SMS campaigns, first advertorial test, Funeral Cost Index research. ZETZ savings calculator and further listings</td>
+<td>First digital leads, cost per lead, buyer acceptance rates</td>
+</tr>
+<tr>
+<td>2. Early organic</td>
+<td>May – Jul</td>
+<td>Price, parents and no-waiting-period pages start to rank, first AI citations, Funeral Cost Index published and pitched</td>
+<td>Modest organic traffic, first AI mentions, PR coverage</td>
+</tr>
+<tr>
+<td>3. Compounding</td>
+<td>Aug 2027 onward</td>
+<td>Bigger terms such as "best funeral cover" become realistic. Life cover and debt review can follow as a separately scoped phase</td>
+<td>Organic and AI leads lower the overall cost per lead</td>
+</tr>
+</tbody>
+</table>
+<p><strong>What to expect:</strong></p>
+<ul>
+<li><strong>January and February are for building.</strong> Any lead before March is a bonus, not part of the plan.</li>
+<li><strong>Organic search and AI take six months or more to pay off.</strong> Until then, leads come from your own channels and from advertorials.</li>
+<li><strong>AI brings visibility more than traffic.</strong> A 100-site GA4 study by Haynes found ChatGPT sent about 0.6% as many visits as Google organic, but those visitors converted about four times better. The value is being the name AI gives when someone asks which cover to get.</li>
+<li><strong>Two decisions outside marketing set the start date:</strong> the compliance route and the name.</li>
+<li><strong>Targets come after the first leads.</strong> Around April, with real cost-per-lead and acceptance data, we agree monthly targets together.</li>
+</ul>
+<h2>Compliance gates</h2>
+<p>These four points need answers before launch. They set the start date as much as the build does.</p>
+<ul>
+<li><strong>FAIS / FSCA:</strong> the brand introduces leads and gives no advice. Which licence or juristic-representative arrangement does it operate under?</li>
+<li><strong>POPIA:</strong> what is the consent wording at capture, and who holds consent once a lead passes to an insurer?</li>
+<li><strong>NCR:</strong> debt review and credit leads need the right registration and wording.</li>
+<li><strong>Insurer relationships:</strong> how do we compare client insurers in public?</li>
+</ul>
+<h2>Scope and fees</h2>
+<p>One monthly retainer of R20,000, starting in January, with no setup fee. The January–February build runs inside the retainer hours. Each site build includes one round of changes; further rounds come out of the monthly hours.</p>
+<p><strong>January and February (Foundations):</strong> brand and domain, site build, calculator hardening with a lead form, tracking and consent set-up, and the automated insurer price monitor. The first 15–20 money pages (the insurer price hub and a page per insurer, cover for parents and pensioners, no waiting period, and funeral costs) are built before launch and go live together. On launch day we also set up the brand's profiles: social accounts, directories, HelloPeter and a brand facts page whose company and FSP details match the official register exactly. For ZETZ: the site rebuild, the price page and the whichvoip listing.</p>
+<h3>What happens each month from March</h3>
+<p>The core is weekly articles for both sites.</p>
+<ul>
+<li><strong>New brand: one article a week from March, rising to three a week</strong> once the site is built and the first pages rank. Articles answer what people search for and ask AI: insurer prices, cover for parents and older relatives, waiting periods, and what a funeral really costs. Each one links to the calculator.</li>
+<li><strong>ZETZ: one article a week</strong> on prices, comparisons and products, the topics AI uses when it recommends a VoIP provider.</li>
+<li><strong>Price monitoring:</strong> an automated check watches the insurers' price and product pages and flags any change, so we update the site when something moves.</li>
+<li><strong>A monthly report</strong> on leads, rankings and what AI says about the brand.</li>
+</ul>
+<h3>One extra every second month</h3>
+<p>Every second month we add one bigger piece of work on top of the articles. A likely order:</p>
+<table>
+<thead>
+<tr>
+<th>Month</th>
+<th>Extra</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>April</td>
+<td>First advertorial test, briefed, written and tracked (media spend is separate)</td>
+</tr>
+<tr>
+<td>June</td>
+<td>Funeral Cost Index, first edition, pitched to the outlets AI cites</td>
+</tr>
+<tr>
+<td>August</td>
+<td>Calculator review: where people drop off, and one fix</td>
+</tr>
+<tr>
+<td>October</td>
+<td>Updates to the pages that are close to page 1 on Google</td>
+</tr>
+<tr>
+<td>December</td>
+<td>Index update, timed for the December funeral-cost news</td>
+</tr>
+</tbody>
+</table>
+<p>We'll change the order as results come in.</p>
+<p><strong>Later phases:</strong> life cover, and debt review if compliance allows, are scoped and priced separately when we get there.</p>
+<p><strong>Not included:</strong> media and advertorial spend, and legal or compliance advice. Hosting, domains, WhatsApp Business messaging and software subscriptions are billed at cost, in your name where possible.</p>
+<h2>What we need from you</h2>
+<p>The name vote and the compliance route are needed by 9 January to start building on 12 January. The rest is needed during Foundations.</p>
+<ul>
+<li>Your vote on the name (by 9 January)</li>
+<li>The compliance route, and who owns consent</li>
+<li>Which insurers buy which lead types, and at what price</li>
+<li>Whether the consent behind your voice and SMS campaigns lets us link them to the calculator</li>
+<li>ZETZ: the current rate card, and which products are in scope (VoIP, SIP, fibre, LTE, bulk SMS)</li>
+<li>Whether your team can build a WhatsApp chat flow for the calculator (optional, it doesn't hold up launch)</li>
+<li>Access to the domain registrar, the calculator build (hlola.app on Lovable) and the ZETZ website</li>
+</ul>
+</main>
+</body>
+</html>
